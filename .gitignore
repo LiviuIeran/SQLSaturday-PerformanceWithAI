@@ -1,0 +1,2 @@
+# VS Code settings - ignore TOML files
+.vscode/*.toml
