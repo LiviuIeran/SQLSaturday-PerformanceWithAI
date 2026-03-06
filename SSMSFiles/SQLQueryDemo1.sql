@@ -1,0 +1,1 @@
+EXEC dbo.Demo1_DashboardQuery @StartDate = '2016-01-01', @EndDate = '2017-12-31';

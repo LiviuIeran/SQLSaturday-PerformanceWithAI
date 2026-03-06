@@ -1,0 +1,37 @@
+{
+  "servers": {
+    "stackoverflow-dbhub": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@bytebase/dbhub@latest",
+        "--transport",
+        "stdio",
+        "--config",
+        ".vscode/dbhub-stackoverflow.toml"
+      ]
+    },
+    "sqlsaturday2026-dbhub": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@bytebase/dbhub@latest",
+        "--transport",
+        "stdio",
+        "--config",
+        ".vscode/dbhub-sqlsaturday2026.toml"
+      ]
+    },
+    "fabricday2025-dbhub": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@bytebase/dbhub@latest",
+        "--transport",
+        "stdio",
+        "--config",
+        ".vscode/dbhub-fabricday2025.toml"
+      ]
+    }
+  }
+}
